@@ -1,0 +1,8 @@
+# Optional but recommended for full functionality
+pygments>=2.16.0
+colorama>=0.4.6
+rich>=13.5.0
+pyfiglet>=0.8.0
+
+# Note: The core functionality works without any external dependencies
+# Install all with: pip install -r requirements.txt
