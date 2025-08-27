@@ -1,6 +1,10 @@
 # MRF Viewer
 
-A powerful Python tool for exploring and visualizing Machine-Readable Files (MRF) in JSON format, commonly used in healthcare price transparency data.
+A Python tool for exploring and visualizing Machine-Readable Files (MRF) in JSON format, commonly used in healthcare price transparency data.
+
+![MRF Viewer Demo](./demo.gif)
+
+📺 **[Watch the intro video on YouTube](https://youtu.be/YOUR_VIDEO_ID)**
 
 ## Features
 
