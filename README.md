@@ -4,7 +4,7 @@ A Python tool for exploring and visualizing Machine-Readable Files (MRF) in JSON
 
 ![MRF Viewer Demo](./demo.gif)
 
-📺 **[Watch the intro video on YouTube](https://youtu.be/YOUR_VIDEO_ID)**
+📺 **[Watch the intro video on YouTube](https://youtu.be/Y0hjyVNR610)**
 
 ## Features
 
